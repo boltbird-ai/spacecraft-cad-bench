@@ -1,0 +1,366 @@
+{
+  "schema_version": "0.56",
+  "bracket_id": "A36",
+  "project_name": "",
+  "project_desc": "",
+  "geometry": {
+    "fixed_fasteners": [
+      {
+        "type": "bolt",
+        "name": "CF1",
+        "location (mm)": {
+          "x": -25.4,
+          "y": -35.772,
+          "z": 71.725
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "1/4",
+          "thread_pitch": 20
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF2",
+        "location (mm)": {
+          "x": -25.4,
+          "y": 73.88,
+          "z": 71.725
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "1/4",
+          "thread_pitch": 20
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF3",
+        "location (mm)": {
+          "x": 25.4,
+          "y": -35.772,
+          "z": 71.725
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "1/4",
+          "thread_pitch": 20
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF4",
+        "location (mm)": {
+          "x": 25.4,
+          "y": 73.88,
+          "z": 71.725
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "1/4",
+          "thread_pitch": 20
+        }
+      }
+    ],
+    "loading_interfaces": [
+      {
+        "load_mass (kg)": 0.05,
+        "load_fasteners": [
+          {
+            "name": "PXL1",
+            "location (mm)": {
+              "x": 44.245,
+              "y": -22.447,
+              "z": -16.202
+            },
+            "install_vector": {
+              "x": 0.4599,
+              "y": 0,
+              "z": -0.8879
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "PXL2",
+            "location (mm)": {
+              "x": 24.031,
+              "y": -22.447,
+              "z": -26.671
+            },
+            "install_vector": {
+              "x": 0.4599,
+              "y": 0,
+              "z": -0.8879
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "PXL3",
+            "location (mm)": {
+              "x": 44.245,
+              "y": 22.447,
+              "z": -16.202
+            },
+            "install_vector": {
+              "x": 0.4599,
+              "y": 0,
+              "z": -0.8879
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "PXL4",
+            "location (mm)": {
+              "x": 24.031,
+              "y": 22.447,
+              "z": -26.671
+            },
+            "install_vector": {
+              "x": 0.4599,
+              "y": 0,
+              "z": -0.8879
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          }
+        ],
+        "load_name": "Positive_X_Load",
+        "load_location (mm)": {
+          "x": 32.0,
+          "y": 0,
+          "z": -18.0
+        }
+      },
+      {
+        "load_mass (kg)": 0.05,
+        "load_fasteners": [
+          {
+            "name": "NXL1",
+            "location (mm)": {
+              "x": -44.245,
+              "y": -22.447,
+              "z": -16.202
+            },
+            "install_vector": {
+              "x": -0.4599,
+              "y": 0,
+              "z": -0.8879
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "NXL2",
+            "location (mm)": {
+              "x": -24.031,
+              "y": -22.447,
+              "z": -26.671
+            },
+            "install_vector": {
+              "x": -0.4599,
+              "y": 0,
+              "z": -0.8879
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "NXL3",
+            "location (mm)": {
+              "x": -44.245,
+              "y": 22.447,
+              "z": -16.202
+            },
+            "install_vector": {
+              "x": -0.4599,
+              "y": 0,
+              "z": -0.8879
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "NXL4",
+            "location (mm)": {
+              "x": -24.031,
+              "y": 22.447,
+              "z": -26.671
+            },
+            "install_vector": {
+              "x": -0.4599,
+              "y": 0,
+              "z": -0.8879
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          }
+        ],
+        "load_name": "Negative_X_Load",
+        "load_location (mm)": {
+          "x": -32.0,
+          "y": 0,
+          "z": -18.0
+        }
+      },
+      {
+        "load_mass (kg)": 0.385,
+        "load_fasteners": [
+          {
+            "name": "NZL1",
+            "location (mm)": {
+              "x": -17.153,
+              "y": 17.153,
+              "z": -55.88
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#12",
+              "thread_pitch": 24
+            }
+          },
+          {
+            "name": "NZL2",
+            "location (mm)": {
+              "x": -17.153,
+              "y": -17.153,
+              "z": -55.88
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#12",
+              "thread_pitch": 24
+            }
+          },
+          {
+            "name": "NZL3",
+            "location (mm)": {
+              "x": 17.153,
+              "y": 17.153,
+              "z": -55.88
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#12",
+              "thread_pitch": 24
+            }
+          },
+          {
+            "name": "NZL4",
+            "location (mm)": {
+              "x": 17.153,
+              "y": -17.153,
+              "z": -55.88
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#12",
+              "thread_pitch": 24
+            }
+          }
+        ],
+        "load_name": "Negative_Z_Load",
+        "load_location (mm)": {
+          "x": -20.0,
+          "y": 0,
+          "z": -80.0
+        }
+      }
+    ],
+    "obstacles": [
+      {
+        "type": "step",
+        "file": "obstacles.step"
+      }
+    ]
+  },
+  "material": {
+    "name": "Aluminum 6061-T6",
+    "property_reference": "Typical room-temperature values, not statistically based design allowables",
+    "modulus_of_elasticity (MPa)": 68900,
+    "poisson_ratio": 0.33,
+    "density (kg/m^3)": 2700,
+    "yield_strength (MPa)": 276
+  },
+  "load_factors (g)": {
+    "x": 68.0,
+    "y": 68.0,
+    "z": 68.0
+  },
+  "design_constraints": {
+    "safety_factor": 1.5,
+    "min_natural_frequency (Hz)": 100,
+    "max_mass (kg)": 0.14,
+    "manufacturing_method": "any"
+  },
+  "optimization_criteria": "maximize_stiffness",
+  "additional_notes": [
+    "Originally designed for CNC machining"
+  ]
+}

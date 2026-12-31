@@ -1,0 +1,308 @@
+{
+  "schema_version": "0.56",
+  "bracket_id": "A59",
+  "project_name": "",
+  "project_desc": "",
+  "geometry": {
+    "fixed_fasteners": [
+      {
+        "type": "bolt",
+        "name": "CF1",
+        "location (mm)": {
+          "x": 32.324,
+          "y": -119.247,
+          "z": 28.935
+        },
+        "install_vector": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "#6",
+          "thread_pitch": 32
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF2",
+        "location (mm)": {
+          "x": 32.324,
+          "y": -107.817,
+          "z": 4.17
+        },
+        "install_vector": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "#6",
+          "thread_pitch": 32
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF3",
+        "location (mm)": {
+          "x": 32.324,
+          "y": -119.247,
+          "z": -20.595
+        },
+        "install_vector": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "#6",
+          "thread_pitch": 32
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF4",
+        "location (mm)": {
+          "x": -47.726,
+          "y": -119.247,
+          "z": 28.935
+        },
+        "install_vector": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "#6",
+          "thread_pitch": 32
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF5",
+        "location (mm)": {
+          "x": -47.726,
+          "y": -107.817,
+          "z": 4.17
+        },
+        "install_vector": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "#6",
+          "thread_pitch": 32
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF6",
+        "location (mm)": {
+          "x": -47.726,
+          "y": -119.247,
+          "z": -20.595
+        },
+        "install_vector": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "#6",
+          "thread_pitch": 32
+        }
+      }
+    ],
+    "loading_interfaces": [
+      {
+        "load_mass (kg)": 0.322,
+        "load_fasteners": [
+          {
+            "name": "ML1",
+            "location (mm)": {
+              "x": 2.453,
+              "y": -14.158,
+              "z": 32.723
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": -1
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "ML2",
+            "location (mm)": {
+              "x": -17.867,
+              "y": -14.158,
+              "z": 32.723
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": -1
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "ML3",
+            "location (mm)": {
+              "x": -30.567,
+              "y": -14.111,
+              "z": 18.753
+            },
+            "install_vector": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "ML4",
+            "location (mm)": {
+              "x": -30.567,
+              "y": -14.013,
+              "z": -10.457
+            },
+            "install_vector": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "ML5",
+            "location (mm)": {
+              "x": -17.867,
+              "y": -13.966,
+              "z": -24.427
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "ML6",
+            "location (mm)": {
+              "x": 2.453,
+              "y": -13.966,
+              "z": -24.427
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": 1
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "ML7",
+            "location (mm)": {
+              "x": 15.153,
+              "y": -14.013,
+              "z": -10.457
+            },
+            "install_vector": {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "ML8",
+            "location (mm)": {
+              "x": 15.153,
+              "y": -14.111,
+              "z": 18.753
+            },
+            "install_vector": {
+              "x": -1,
+              "y": 0,
+              "z": 0
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          }
+        ],
+        "load_name": "MainLoad",
+        "load_location (mm)": {
+          "x": -7.696,
+          "y": -14.072,
+          "z": 4.166
+        }
+      }
+    ],
+    "obstacles": [
+      {
+        "type": "step",
+        "file": "obstacles.step"
+      }
+    ]
+  },
+  "material": {
+    "name": "Titanium (Ti-6Al-4V)",
+    "property_reference": "Typical room-temperature values for the annealed condition, not statistically based design allowables",
+    "modulus_of_elasticity (MPa)": 113800,
+    "poisson_ratio": 0.34,
+    "density (kg/m^3)": 4430,
+    "yield_strength (MPa)": 880
+  },
+  "load_factors (g)": {
+    "x": 63.725,
+    "y": 63.725,
+    "z": 63.725
+  },
+  "design_constraints": {
+    "safety_factor": 1.5,
+    "manufacturing_method": "any"
+  },
+  "optimization_criteria": "minimize_mass",
+  "additional_notes": [
+    "Originally designed for CNC machining"
+  ]
+}

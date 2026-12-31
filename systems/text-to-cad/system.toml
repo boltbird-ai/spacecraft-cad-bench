@@ -1,0 +1,5 @@
+name = "text-to-cad"
+version = "0.11.31"
+url = "https://github.com/earthtojake/text-to-cad"
+kernel = "OpenCASCADE, through build123d"
+prompt = "Model the bracket with text-to-cad: the `cad` command, with its `cad` and `fea` skills, is installed. Load the `cad` skill first. Do not use another CAD library directly."

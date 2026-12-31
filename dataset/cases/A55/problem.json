@@ -1,0 +1,198 @@
+{
+  "schema_version": "0.56",
+  "bracket_id": "A55",
+  "project_name": "",
+  "project_desc": "",
+  "geometry": {
+    "fixed_fasteners": [
+      {
+        "type": "bolt",
+        "name": "CF1",
+        "location (mm)": {
+          "x": -12.7,
+          "y": 22.3,
+          "z": 27.94
+        },
+        "install_vector": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "1/4",
+          "thread_pitch": 20
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF2",
+        "location (mm)": {
+          "x": 12.7,
+          "y": 22.3,
+          "z": 27.94
+        },
+        "install_vector": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "1/4",
+          "thread_pitch": 20
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF3",
+        "location (mm)": {
+          "x": -114.3,
+          "y": 22.3,
+          "z": -38.1
+        },
+        "install_vector": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "1/4",
+          "thread_pitch": 20
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF4",
+        "location (mm)": {
+          "x": 114.3,
+          "y": 22.3,
+          "z": -38.1
+        },
+        "install_vector": {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "1/4",
+          "thread_pitch": 20
+        }
+      }
+    ],
+    "loading_interfaces": [
+      {
+        "load_mass (kg)": 6.804,
+        "load_fasteners": [
+          {
+            "name": "ML1",
+            "location (mm)": {
+              "x": 22.184,
+              "y": 52.705,
+              "z": 12.527
+            },
+            "install_vector": {
+              "x": -0.1908,
+              "y": 0,
+              "z": -0.9816
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "ML2",
+            "location (mm)": {
+              "x": -22.184,
+              "y": 52.705,
+              "z": 12.527
+            },
+            "install_vector": {
+              "x": 0.1908,
+              "y": 0,
+              "z": -0.9816
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "ML3",
+            "location (mm)": {
+              "x": 22.184,
+              "y": 509.905,
+              "z": 12.527
+            },
+            "install_vector": {
+              "x": -0.1908,
+              "y": 0,
+              "z": -0.9816
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "ML4",
+            "location (mm)": {
+              "x": -22.184,
+              "y": 509.905,
+              "z": 12.527
+            },
+            "install_vector": {
+              "x": 0.1908,
+              "y": 0,
+              "z": -0.9816
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          }
+        ],
+        "load_name": "MainLoad",
+        "load_location (mm)": {
+          "x": 0,
+          "y": 410.0,
+          "z": -100.0
+        }
+      }
+    ],
+    "obstacles": [
+      {
+        "type": "step",
+        "file": "obstacles.step"
+      }
+    ]
+  },
+  "material": {
+    "name": "Aluminum 6061-T6",
+    "property_reference": "Typical room-temperature values, not statistically based design allowables",
+    "modulus_of_elasticity (MPa)": 68900,
+    "poisson_ratio": 0.33,
+    "density (kg/m^3)": 2700,
+    "yield_strength (MPa)": 276
+  },
+  "load_factors (g)": {
+    "x": 2.0,
+    "y": 2.0,
+    "z": 9.0
+  },
+  "design_constraints": {
+    "safety_factor": 1.5,
+    "manufacturing_method": "any"
+  },
+  "optimization_criteria": "minimize_mass",
+  "additional_notes": [
+    "Originally designed for CNC machining"
+  ]
+}

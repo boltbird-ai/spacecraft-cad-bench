@@ -1,0 +1,207 @@
+{
+  "schema_version": "0.56",
+  "bracket_id": "A39",
+  "project_name": "",
+  "project_desc": "",
+  "geometry": {
+    "fixed_fasteners": [
+      {
+        "type": "bolt",
+        "name": "CF1",
+        "location (mm)": {
+          "x": 14.805,
+          "y": -209.535,
+          "z": 159.845
+        },
+        "install_vector": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "mount_type": "threaded",
+        "bolt_spec": {
+          "size": "#6",
+          "thread_pitch": 32
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF2",
+        "location (mm)": {
+          "x": 14.805,
+          "y": -209.535,
+          "z": 148.466
+        },
+        "install_vector": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "mount_type": "threaded",
+        "bolt_spec": {
+          "size": "#6",
+          "thread_pitch": 32
+        }
+      }
+    ],
+    "loading_interfaces": [
+      {
+        "load_mass (kg)": 0.05,
+        "load_fasteners": [
+          {
+            "name": "PYL1",
+            "location (mm)": {
+              "x": 34.719,
+              "y": -203.05,
+              "z": 181.888
+            },
+            "install_vector": {
+              "x": 0,
+              "y": -1,
+              "z": 0
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#2",
+              "thread_pitch": 56
+            }
+          },
+          {
+            "name": "PYL2",
+            "location (mm)": {
+              "x": 82.752,
+              "y": -203.05,
+              "z": 154.156
+            },
+            "install_vector": {
+              "x": 0,
+              "y": -1,
+              "z": 0
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#2",
+              "thread_pitch": 56
+            }
+          },
+          {
+            "name": "PYL3",
+            "location (mm)": {
+              "x": 34.719,
+              "y": -203.05,
+              "z": 126.423
+            },
+            "install_vector": {
+              "x": 0,
+              "y": -1,
+              "z": 0
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#2",
+              "thread_pitch": 56
+            }
+          }
+        ],
+        "load_name": "Positive_Y_Load",
+        "load_location (mm)": {
+          "x": 50.73,
+          "y": -210.448,
+          "z": 154.156
+        }
+      },
+      {
+        "load_mass (kg)": 0.05,
+        "load_fasteners": [
+          {
+            "name": "NYL1",
+            "location (mm)": {
+              "x": 36.109,
+              "y": -226.711,
+              "z": 179.596
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#4",
+              "thread_pitch": 40
+            }
+          },
+          {
+            "name": "NYL2",
+            "location (mm)": {
+              "x": 79.972,
+              "y": -226.711,
+              "z": 154.272
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#4",
+              "thread_pitch": 40
+            }
+          },
+          {
+            "name": "NYL3",
+            "location (mm)": {
+              "x": 36.109,
+              "y": -226.711,
+              "z": 128.947
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#4",
+              "thread_pitch": 40
+            }
+          }
+        ],
+        "load_name": "Negative_Y_Load",
+        "load_location (mm)": {
+          "x": 50.73,
+          "y": -224.448,
+          "z": 154.156
+        }
+      }
+    ],
+    "obstacles": [
+      {
+        "type": "step",
+        "file": "obstacles.step"
+      }
+    ]
+  },
+  "material": {
+    "name": "Aluminum 6061-T6",
+    "property_reference": "Typical room-temperature values, not statistically based design allowables",
+    "modulus_of_elasticity (MPa)": 68900,
+    "poisson_ratio": 0.33,
+    "density (kg/m^3)": 2700,
+    "yield_strength (MPa)": 276
+  },
+  "load_factors (g)": {
+    "x": 68.0,
+    "y": 68.0,
+    "z": 68.0
+  },
+  "design_constraints": {
+    "safety_factor": 1.5,
+    "manufacturing_method": "any"
+  },
+  "optimization_criteria": "minimize_mass",
+  "additional_notes": [
+    "Originally designed for CNC machining"
+  ]
+}

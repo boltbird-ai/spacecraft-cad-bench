@@ -1,0 +1,11 @@
+name = "SolidCraft"
+version = "0.78.0"
+url = "https://github.com/tangency-labs/solidcraft"
+kernel = "SolidCraft's own"
+prompt = "Model the bracket with SolidCraft: its MCP server and its `solidcraft-*` skills are installed. Load the `solidcraft-modeling` skill first. Do not use another CAD library directly."
+
+[[mcp_servers]]
+name = "solidcraft"
+transport = "stdio"
+command = "solidcraft-cli"
+args = ["mcp", "--headless", "--allow-path", "/app"]

@@ -1,0 +1,125 @@
+{
+  "schema_version": "0.56",
+  "bracket_id": "A67",
+  "project_name": "",
+  "project_desc": "",
+  "geometry": {
+    "fixed_fasteners": [
+      {
+        "type": "bolt",
+        "name": "CF1",
+        "location (mm)": {
+          "x": -160.697,
+          "y": -112.532,
+          "z": 0
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "mount_type": "threaded",
+        "bolt_spec": {
+          "size": "#4",
+          "thread_pitch": 40
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF2",
+        "location (mm)": {
+          "x": -149.631,
+          "y": -101.467,
+          "z": 0
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "mount_type": "threaded",
+        "bolt_spec": {
+          "size": "#4",
+          "thread_pitch": 40
+        }
+      }
+    ],
+    "loading_interfaces": [
+      {
+        "load_name": "TopLoad",
+        "load_location (mm)": {
+          "x": -230.0,
+          "y": -10.0,
+          "z": -80.0
+        },
+        "load_mass (kg)": 2.0,
+        "load_fasteners": [
+          {
+            "name": "ML1",
+            "location (mm)": {
+              "x": -183.261,
+              "y": -65.202,
+              "z": -17.526
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": -1
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#4",
+              "thread_pitch": 40
+            }
+          },
+          {
+            "name": "ML2",
+            "location (mm)": {
+              "x": -171.882,
+              "y": -65.202,
+              "z": -17.526
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": -1
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "#4",
+              "thread_pitch": 40
+            }
+          }
+        ]
+      }
+    ],
+    "obstacles": [
+      {
+        "type": "step",
+        "file": "obstacles.step"
+      }
+    ]
+  },
+  "material": {
+    "name": "Aluminum 6061-T6",
+    "property_reference": "Typical room-temperature values, not statistically based design allowables",
+    "modulus_of_elasticity (MPa)": 68900,
+    "poisson_ratio": 0.33,
+    "density (kg/m^3)": 2700,
+    "yield_strength (MPa)": 276
+  },
+  "load_factors (g)": {
+    "x": 2.0,
+    "y": 2.0,
+    "z": 2.0
+  },
+  "design_constraints": {
+    "safety_factor": 1.5,
+    "min_natural_frequency (Hz)": 100,
+    "manufacturing_method": "any"
+  },
+  "optimization_criteria": "minimize_mass",
+  "additional_notes": [
+    "Originally designed for CNC machining"
+  ]
+}

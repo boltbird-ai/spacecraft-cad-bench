@@ -1,0 +1,191 @@
+{
+  "schema_version": "0.56",
+  "bracket_id": "A58",
+  "project_name": "",
+  "project_desc": "",
+  "geometry": {
+    "fixed_fasteners": [
+      {
+        "type": "bolt",
+        "name": "CF1",
+        "location (mm)": {
+          "x": 422.49,
+          "y": 323.573,
+          "z": 32.842
+        },
+        "install_vector": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "#6",
+          "thread_pitch": 32
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF2",
+        "location (mm)": {
+          "x": 422.49,
+          "y": 303.573,
+          "z": 32.842
+        },
+        "install_vector": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "#6",
+          "thread_pitch": 32
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF3",
+        "location (mm)": {
+          "x": 422.49,
+          "y": 323.573,
+          "z": 7.442
+        },
+        "install_vector": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "#6",
+          "thread_pitch": 32
+        }
+      }
+    ],
+    "loading_interfaces": [
+      {
+        "load_mass (kg)": 0.33,
+        "load_fasteners": [
+          {
+            "name": "UL1",
+            "location (mm)": {
+              "x": 457.706,
+              "y": 333.096,
+              "z": 164.907
+            },
+            "install_vector": {
+              "x": 0,
+              "y": -1,
+              "z": 0
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#12",
+              "thread_pitch": 24
+            }
+          },
+          {
+            "name": "UL2",
+            "location (mm)": {
+              "x": 457.706,
+              "y": 333.096,
+              "z": 238.871
+            },
+            "install_vector": {
+              "x": 0,
+              "y": -1,
+              "z": 0
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#12",
+              "thread_pitch": 24
+            }
+          }
+        ],
+        "load_name": "UpperLoad",
+        "load_location (mm)": {
+          "x": 458.0,
+          "y": 345.0,
+          "z": 201.0
+        }
+      },
+      {
+        "load_mass (kg)": 0.08,
+        "load_fasteners": [
+          {
+            "name": "LL1",
+            "location (mm)": {
+              "x": 455.487,
+              "y": 333.096,
+              "z": 52.363
+            },
+            "install_vector": {
+              "x": 0,
+              "y": -1,
+              "z": 0
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "LL2",
+            "location (mm)": {
+              "x": 455.487,
+              "y": 333.096,
+              "z": 122.721
+            },
+            "install_vector": {
+              "x": 0,
+              "y": -1,
+              "z": 0
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          }
+        ],
+        "load_name": "LowerLoad",
+        "load_location (mm)": {
+          "x": 456.0,
+          "y": 340.0,
+          "z": 87.0
+        }
+      }
+    ],
+    "obstacles": [
+      {
+        "type": "step",
+        "file": "obstacles.step"
+      }
+    ]
+  },
+  "material": {
+    "name": "Aluminum 6061-T6",
+    "property_reference": "Typical room-temperature values, not statistically based design allowables",
+    "modulus_of_elasticity (MPa)": 68900,
+    "poisson_ratio": 0.33,
+    "density (kg/m^3)": 2700,
+    "yield_strength (MPa)": 276
+  },
+  "load_factors (g)": {
+    "x": 4.2,
+    "y": 5.6,
+    "z": 4.2
+  },
+  "design_constraints": {
+    "safety_factor": 1.5,
+    "min_natural_frequency (Hz)": 100,
+    "manufacturing_method": "any"
+  },
+  "optimization_criteria": "minimize_mass",
+  "additional_notes": [
+    "Originally designed for CNC machining"
+  ]
+}

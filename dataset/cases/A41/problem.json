@@ -1,0 +1,162 @@
+{
+  "schema_version": "0.56",
+  "bracket_id": "A41",
+  "project_name": "",
+  "project_desc": "",
+  "geometry": {
+    "fixed_fasteners": [
+      {
+        "type": "bolt",
+        "name": "CF1",
+        "location (mm)": {
+          "x": -25.172,
+          "y": 223.975,
+          "z": 0.0
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "1/4",
+          "thread_pitch": 20
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF2",
+        "location (mm)": {
+          "x": -25.172,
+          "y": 79.195,
+          "z": 0.0
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "1/4",
+          "thread_pitch": 20
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF3",
+        "location (mm)": {
+          "x": 45.948,
+          "y": 151.585,
+          "z": 0.0
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "1/4",
+          "thread_pitch": 20
+        }
+      }
+    ],
+    "loading_interfaces": [
+      {
+        "load_mass (kg)": 0.68,
+        "load_fasteners": [
+          {
+            "name": "ML1",
+            "location (mm)": {
+              "x": 0,
+              "y": 110.008,
+              "z": 216.357
+            },
+            "install_vector": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "1/4",
+              "thread_pitch": 20
+            }
+          },
+          {
+            "name": "ML2",
+            "location (mm)": {
+              "x": 0,
+              "y": 151.585,
+              "z": 340.856
+            },
+            "install_vector": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "1/4",
+              "thread_pitch": 20
+            }
+          },
+          {
+            "name": "ML3",
+            "location (mm)": {
+              "x": 0,
+              "y": 193.162,
+              "z": 216.357
+            },
+            "install_vector": {
+              "x": 1,
+              "y": 0,
+              "z": 0
+            },
+            "mount_type": "clearance",
+            "bolt_spec": {
+              "size": "1/4",
+              "thread_pitch": 20
+            }
+          }
+        ],
+        "load_name": "MainLoad",
+        "load_location (mm)": {
+          "x": 65.0,
+          "y": 151.585,
+          "z": 271.856
+        }
+      }
+    ],
+    "obstacles": [
+      {
+        "type": "step",
+        "file": "obstacles.step"
+      }
+    ]
+  },
+  "material": {
+    "name": "Aluminum 6061-T6",
+    "property_reference": "Typical room-temperature values, not statistically based design allowables",
+    "modulus_of_elasticity (MPa)": 68900,
+    "poisson_ratio": 0.33,
+    "density (kg/m^3)": 2700,
+    "yield_strength (MPa)": 276
+  },
+  "load_factors (g)": {
+    "x": 68.0,
+    "y": 68.0,
+    "z": 68.0
+  },
+  "design_constraints": {
+    "safety_factor": 1.5,
+    "min_natural_frequency (Hz)": 140,
+    "manufacturing_method": "any"
+  },
+  "optimization_criteria": "minimize_mass",
+  "additional_notes": [
+    "Originally designed for CNC machining"
+  ]
+}

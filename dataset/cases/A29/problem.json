@@ -1,0 +1,200 @@
+{
+  "schema_version": "0.56",
+  "bracket_id": "A29",
+  "project_name": "",
+  "project_desc": "",
+  "geometry": {
+    "fixed_fasteners": [
+      {
+        "type": "bolt",
+        "name": "CF1",
+        "location (mm)": {
+          "x": -40.385,
+          "y": 34.382,
+          "z": -25.205
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "M4",
+          "thread_pitch": 0.7
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF2",
+        "location (mm)": {
+          "x": 97.131,
+          "y": 34.382,
+          "z": -25.205
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "M4",
+          "thread_pitch": 0.7
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF3",
+        "location (mm)": {
+          "x": 97.131,
+          "y": -51.724,
+          "z": -25.205
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "M4",
+          "thread_pitch": 0.7
+        }
+      },
+      {
+        "type": "bolt",
+        "name": "CF4",
+        "location (mm)": {
+          "x": -40.385,
+          "y": -51.724,
+          "z": -25.205
+        },
+        "install_vector": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "mount_type": "clearance",
+        "bolt_spec": {
+          "size": "M4",
+          "thread_pitch": 0.7
+        }
+      }
+    ],
+    "loading_interfaces": [
+      {
+        "load_mass (kg)": 0.269,
+        "load_fasteners": [
+          {
+            "name": "TL1",
+            "location (mm)": {
+              "x": -28.777,
+              "y": 34.382,
+              "z": -12.505
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": -1
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "TL2",
+            "location (mm)": {
+              "x": 85.523,
+              "y": 34.382,
+              "z": -12.505
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": -1
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "TL3",
+            "location (mm)": {
+              "x": -28.777,
+              "y": -51.724,
+              "z": -12.505
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": -1
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          },
+          {
+            "name": "TL4",
+            "location (mm)": {
+              "x": 85.523,
+              "y": -51.724,
+              "z": -12.505
+            },
+            "install_vector": {
+              "x": 0,
+              "y": 0,
+              "z": -1
+            },
+            "mount_type": "threaded",
+            "bolt_spec": {
+              "size": "#6",
+              "thread_pitch": 32
+            }
+          }
+        ],
+        "load_name": "TopLoad",
+        "load_location (mm)": {
+          "x": 36.043,
+          "y": -3.15,
+          "z": -2.54
+        }
+      }
+    ],
+    "obstacles": [
+      {
+        "type": "step",
+        "file": "obstacles.step"
+      }
+    ]
+  },
+  "material": {
+    "name": "Aluminum 6061-T6",
+    "property_reference": "Typical room-temperature values, not statistically based design allowables",
+    "modulus_of_elasticity (MPa)": 68900,
+    "poisson_ratio": 0.33,
+    "density (kg/m^3)": 2700,
+    "yield_strength (MPa)": 276
+  },
+  "load_factors (g)": {
+    "x": 68.0,
+    "y": 68.0,
+    "z": 68.0
+  },
+  "design_constraints": {
+    "safety_factor": 1.5,
+    "min_natural_frequency (Hz)": 100,
+    "manufacturing_method": "any"
+  },
+  "optimization_criteria": "minimize_mass",
+  "additional_notes": [
+    "Ensure compatibility with existing mounting interface",
+    "Originally designed for CNC machining"
+  ]
+}

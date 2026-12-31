@@ -1,0 +1,16 @@
+[project]
+name = "bracketcheck"
+version = "0.3.1"
+description = "Checks a bracket STEP file against a Text-to-Structure problem: geometry, fasteners, strength, frequency, mass."
+requires-python = ">=3.11"
+dependencies = ["gmsh==4.15.2", "numpy>=2,<3", "scipy>=1.14,<2", "pypardiso==0.4.7"]
+
+[project.scripts]
+bracketcheck = "bracketcheck.cli:main"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["bracketcheck"]
